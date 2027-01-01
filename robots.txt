@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raspy-dust-3dd6.tahsinulislam106.workers.dev/sitemap.xml
